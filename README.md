@@ -10,7 +10,7 @@ Practical, read-only checks for security and compliance. Each check includes an 
 
 1. Open a repository you are authorized to review in your coding agent. Prefer an isolated checkout with no real secrets or customer data.
 2. Have the agent load the check's `SKILL.md` and use the [starter prompt](checks/post-quantum-readiness/prompt.md). You can also give it the skill text directly.
-3. Compare the structure with the [synthetic example report](checks/post-quantum-readiness/examples/report.md). Review every finding before sharing it.
+3. Compare the structure with the [synthetic example report (PDF)](checks/post-quantum-readiness/examples/report.pdf). Review every finding before sharing it.
 
 Source findings are not runtime verification, a penetration test, or a certification. Nothing here requires installing a scanner or changing the target repository. Do not send sensitive source to an unapproved provider.
 

@@ -20,4 +20,4 @@ Record the authorized target, commit, and what is out of scope. Use tracked sour
 
 Lead with the top actions. Then give each finding an ID, priority (or unranked if impact is unknown), status/confidence, path and lines or other evidence, impact, proposed update, and a verification/rollback step. Label actions that need separate approval and identify the owner by role where known. List limitations, provider/runtime unknowns, and what would resolve them. Do not imply readiness or compliance merely because a pattern was absent.
 
-See the [synthetic report](examples/report.md) for the format and the [NIST announcement for FIPS 203, 204 and 205](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/) for the algorithm roles.
+See the [synthetic report (PDF)](examples/report.pdf) for the format and the [NIST announcement for FIPS 203, 204 and 205](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/) for the algorithm roles.
